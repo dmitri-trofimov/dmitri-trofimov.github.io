@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TorchPill Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fffdf9;
+      --card: #f6f2ea;
+      --text: #1e1b16;
+      --muted: #5e574c;
+      --accent: #b86e00;
+      --border: #e5dfd3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #15130f;
+        --card: #1f1c16;
+        --text: #f3ede4;
+        --muted: #b8afa1;
+        --accent: #ffb830;
+        --border: #332e26;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 20px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.85rem;
+      line-height: 1.2;
+    }
+    .updated {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .summary {
+      padding: 16px 20px;
+      margin: 0 0 28px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+    h2 {
+      margin: 28px 0 8px;
+      font-size: 1.15rem;
+    }
+    p, li {
+      margin: 0 0 12px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0 0 14px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>TorchPill Privacy Policy</h1>
+    <p class="updated">Last updated: December 18, 2026</p>
+
+    <div class="summary">
+      <strong>Short version:</strong> TorchPill runs 100% locally on your device. It does not collect, store, or transmit any personal data, analytics, or telemetry, and it does not request the <code>INTERNET</code> or <code>CAMERA</code> permission.
+    </div>
+
+    <h2>1. Data Collection</h2>
+    <p>TorchPill collects zero personal data, usage analytics, crash telemetry, or advertising identifiers. The app does not require an account and does not request the <code>INTERNET</code> permission, so it cannot send data from your device on its own.</p>
+
+    <h2>2. Permissions Used</h2>
+    <p>TorchPill requests only the minimal Android permissions required for its core functionality:</p>
+    <ul>
+      <li><strong>Display over other apps</strong> (<code>SYSTEM_ALERT_WINDOW</code>): displays the floating brightness slider pill over your screen when the flashlight turns on.</li>
+      <li><strong>Foreground Service</strong> (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>): keeps the lightweight flashlight listener active so the pill appears whenever you turn on the flashlight via hardware buttons or Quick Settings.</li>
+      <li><strong>Run at startup</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): restarts the listener automatically after your device reboots when the service is enabled.</li>
+      <li><strong>Vibrate</strong> (<code>VIBRATE</code>): provides optional haptic feedback on brightness steps.</li>
+    </ul>
+    <p>TorchPill does <strong>not</strong> request <code>CAMERA</code>, <code>INTERNET</code>, Location, Contacts, or Accessibility Service permissions.</p>
+
+    <h2>3. Local Storage &amp; Diagnostics</h2>
+    <p>Your preferences (pill theme, screen edge, vertical position, saved brightness level, and auto-hide delay) and local diagnostic logs are stored exclusively on your device. Diagnostic logs are never uploaded automatically; they are only accessible if you explicitly open the Diagnostics viewer and choose to copy them.</p>
+
+    <h2>4. Optional Feedback</h2>
+    <p>If you choose to tap <em>Send feedback</em> in the app, TorchPill opens an external <a href="https://docs.google.com/forms/d/e/1FAIpQLSeGKVHoGLdXPAaAqEGwyy00QAgwBsYXbqlk4aGOg2XMoocD7A/viewform" rel="noopener noreferrer">Google Form</a> in your web browser with basic technical device information (device model, Android version, app version, and supported flashlight brightness levels) pre-filled. You can also voluntarily choose to include recent local diagnostic logs (containing only app and flashlight events, with no personal data). Everything pre-filled is visible in the form so you can review or remove it before submitting. Submitting feedback is completely voluntary and governed by <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>.</p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>If TorchPill's data practices ever change (for example, if optional paid features via Google Play Billing are added in the future), this policy will be updated before those changes take effect.</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have questions about this Privacy Policy, you can reach the developer via the <a href="https://docs.google.com/forms/d/e/1FAIpQLSeGKVHoGLdXPAaAqEGwyy00QAgwBsYXbqlk4aGOg2XMoocD7A/viewform" rel="noopener noreferrer">TorchPill Feedback form</a> or via the developer contact listed on Google Play.</p>
+  </main>
+</body>
+</html>
